@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>QuickQuiz</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="quiz">
+<section id="start" class="start-card">
+  <small>KNOWLEDGE CHECK</small><h1>QuickQuiz</h1>
+  <p>Test your web-development knowledge with 10 questions.</p>
+  <label for="name">Your Name</label><input id="name" type="text" placeholder="Enter your name">
+  <button id="startBtn">Start Test →</button>
+</section>
+
+<div id="test" class="hidden">
+<header><div><small>KNOWLEDGE CHECK</small><h1>QuickQuiz</h1><p id="welcome"></p></div><div class="timer">⏱ <span id="time">120</span>s</div></header>
+<div class="progress"><div id="progressBar"></div></div>
+<div class="layout">
+<aside class="sidebar">
+<h3>Quiz Overview</h3>
+<div class="stats"><span>Answered</span><b id="answered">0</b><span>Skipped</span><b id="skipped">0</b><span>Remaining</span><b id="remaining">10</b></div>
+<div class="legend"><span class="dot answered-dot"></span> Answered &nbsp; <span class="dot skipped-dot"></span> Skipped &nbsp; <span class="dot current-dot"></span> Current</div>
+<div id="nav" class="nav"></div>
+</aside>
+<main id="questionBox" class="question-box">
+<p class="question-no">Question <span id="current">1</span> of <span id="total">10</span></p>
+<h2 id="question"></h2><div id="options"></div>
+<div class="buttons"><button id="prev">← Previous</button><button id="skip">Skip</button><button id="next">Next →</button></div>
+</main></div></div>
+
+<section id="result" class="result"><div class="result-icon">🏆</div><h2>Quiz Completed!</h2><p id="resultName"></p><p>Your Score</p><strong id="score">0 / 10</strong><h3 id="percentage">0%</h3><div class="result-grid"><span>Correct <b id="correct">0</b></span><span>Incorrect <b id="incorrect">0</b></span><span>Skipped <b id="resultSkipped">0</b></span></div><p id="summary"></p><button onclick="restart()">🔄 Try Again</button></section>
+</div>
+<script src="scipt.js"></script>
+</body></html>
